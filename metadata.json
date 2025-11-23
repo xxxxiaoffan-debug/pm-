@@ -1,0 +1,7 @@
+{
+  "name": "PM照相馆证件照工具",
+  "description": "一款基于Gemini AI的智能证件照生成工具。支持一键换底（白/蓝/红/灰），自动生成1寸及2寸标准证件照，采用iOS简约毛玻璃风格设计，专为微信小程序WebView环境优化。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
